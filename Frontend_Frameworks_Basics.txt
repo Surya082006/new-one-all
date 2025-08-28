@@ -1,0 +1,41 @@
+Frontend_Frameworks:
+--------------------
+
+web applications will be stored under web server.
+ex:- apache tomcat,
+enterprise applications as well as web applications will be stored under application server
+ex:- jboss, weblogic, netbeans, glassfish, etc.....
+
+frontend code : the designs which we can display infront of the user based on his request
+backend code
+
+syllabus
+CO1 : Git and Version Control Systems, Introduction to HTML/CSS
+CO2 : HTML5 and CSS3 and JavaScript
+CO3 : Fundamentals of React and UI Development
+CO4 : Advanced React and Introduction to backend using nodejs/express
+        and introduction to NextJs
+
+Telegram Group:
+https://tinyurl.com/Y24-ODDSEM-S203
+
+Configure git with GitHub details:
+step-1:
+Open command prompt, give the following commands:
+1. git config --global user.name "github_username"
+2. git config --global user.email "github_email"
+
+Note: If you already configured with above details earlier, 
+       we can check it with following command
+        -> git config --list
+Note: If you did any wrong configuration, we can unset using 
+       below commands
+      1. to unset user.name:
+         git config --global --unset user.name
+      2. to unset user.email:
+         git config --global --unset user.email
+
+
+
+
+

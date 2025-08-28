@@ -1,0 +1,69 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .container{
+        background-color: white;
+    }
+        .container{
+        display: grid;
+        height: 100%;
+        grid-template-columns: auto auto auto;
+        grid-template-rows: auto auto auto;
+        grid-row: auto;
+        background-color: bisque;
+        gap: 2.5px;
+    }
+    .item-1{
+        border: 5px blueviolet;
+        grid-row-start: 1;
+        grid-row-end: 2;
+        grid-column-start: 1;
+        grid-column-end: 4;
+        background-color: wheat ;
+       height: 60vh;
+    }
+      .item-2{
+        border: 5px blueviolet;
+        grid-column-start: 1;
+        grid-column-end: span 2;
+        background-color:red     ;
+        height: 60vh;
+
+    }
+      .item-3{
+        border:1px green;
+        background-color: yellow;
+        grid-row-start: 2;
+        grid-row-end: span 4;
+        height: 60vh;
+    }
+      .item-4{
+        border: 1px black;
+        background-color: aliceblue;
+        height: 60vh;
+    }
+      .item-5{
+        border: 1px blueviolet;
+        background-color: navy;
+        height: 60vh;
+    }
+
+    </style>
+
+</head>
+<body>
+    <div class="container"> 
+        <div class="item-1"> HEADER</div>
+        <div class="item-2">SEARCH</div>
+        <div class="item-3">LEFT SIDEBAR</div>
+        <div class="item-4">MIDDLE</div>
+        <div class="item-5">RIGHT SIDEBAR</div>
+    </div>
+
+</body>
+</html>

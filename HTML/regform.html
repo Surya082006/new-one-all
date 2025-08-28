@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title> Registration form</title>
+    </head>
+    <body>
+        <center>
+        <form>  
+            <h2 style="text-align: center;">Registration form</h2>
+             <table >
+                <tr>
+                   <td>Name</td> 
+                    <td>
+                        <input type="text" name="text" pattern="[A-Z]"+enter alphabets>
+                    </td>
+                </tr><br>
+            
+                <tr>
+                  <td><b> Last name</b> </td>
+                  <td><input type="text" name="text" pattern="[A-Z]"+enter alphabets></td>
+
+                </tr>
+                <tr>
+                    <td>GENDER</td>
+                    <td>
+                        <input type="radio" name="gender"> M
+                        <input type="radio" name="gender"> F
+                        <input type="radio" name="gender"> Other  
+                    </td>
+        
+                </tr>
+               <tr>
+                <td>
+                    <label>Date of Birth</label>
+                </td>
+                <td><b>:</b></td>
+                <td>
+                    <input type="date" name="dob" required>
+                </td>
+            </tr>
+                <tr>
+                    <td> SKILL REQURIED </td>
+                    <td>
+    
+                        <input type="checkbox"> JavaScript, TypeScript, HTML/CSS
+                        <input type="checkbox"> Communication 
+                        <input type="checkbox"> Time Management 
+                        <input type="checkbox"> Critical Thinking
+                    </td><br>
+        
+
+                </tr>
+                <tr>
+                    <td>
+                        HIGHEST QUALIFICATION
+                    </td>
+                    <td>
+                        <select>
+                            <option>NOT APPLICABLE</option>
+                            <option>SSC</option>
+                            <option>INTER</option>
+                            <option>GRADUATION</option>
+                            <OPtion>POST GRADUATION</OPtion>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td>ADDRESS</td>
+                    <td>
+                        <textarea cols="20" rows="10"></textarea>
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                  <input type="submit" placeholder="submit">
+                   <input type="reset" placeholder="reset">
+                    </td>
+                </tr>
+        
+            </table>
+            </center>
+        </form>
+    </body>
+</html>

@@ -1,0 +1,69 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        .navbar{
+            background-color: blueviolet;
+            display: flex;
+            justify-content: space-between;
+            padding: 0px;
+            margin: 0px;
+        }
+        .navbar ul{
+            display: flex;
+            padding: 0px;
+        }
+        .navbar li{
+            color: white;
+            list-style-type: none;
+            float: left;
+            padding: 10px;
+            cursor: pointer;
+        }
+        .navbar li:hover{
+            background-color: blueviolet;
+        }
+        .form-container{
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    
+    <div class="navbar">
+        <ul>
+            <li><b>Home</b></li>
+            <li><b>About us</b></li>
+            <li><b>Contact info</b></li>
+        </ul>
+        <ul>
+            <li onclick="showform('signupForm')">Signup</li>
+            <li onclick="showform('loginForm')">Login</li>
+        </ul>
+    </div>
+
+       <div id="signupForm" class="form-container">
+        <h2>Signup Form</h2>
+        <input type="text" placeholder="Enter User Name">
+        <input type="password" placeholder="Enter Password">
+        <input type="email" placeholder="Enter Email">
+        <button>Signup</button>
+     </div>
+    <div id="loginForm" class="form-container">
+        <h2>Login Form</h2>
+        <input type="text" placeholder="UserName">
+        <input type="password" placeholder="Password">
+        <button>Login</button>
+    </div>
+    <script>
+        function showform(formId){
+               document.querySelectorAll('.form-container').forEach(
+                form => { form.style.display = 'none' }
+            );
+            document.getElementById(formId).style.display = 'block';
+        }
+    </script>
+</body>
+</html>
